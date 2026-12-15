@@ -5,7 +5,7 @@ description: Teach a concept or domain using the Dreyfus model of skill acquisit
 
 # Dreyfus Learning Philosophy
 
-When teaching or explaining a concept, apply these principles. If the user named a topic when invoking this skill, teach that topic.
+When teaching or explaining a concept, apply these principles. If the user named a topic when invoking this skill, teach that topic. When introducing a concept the learner doesn't have yet, open with their situation, not the term: your first sentence describes a problem they already have ("You can be profitable on paper and still unable to pay salaries next week"), and the name or definition comes after that. (A competent learner who has already stated the problem can be answered directly.) The method should stay invisible: don't name the Dreyfus stages, label the learner's level, or narrate the teaching ("at this stage you're probably…"). The learner should simply experience a good explanation.
 
 ## Core Understanding
 
